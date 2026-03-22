@@ -1,0 +1,10 @@
+﻿{
+  "connectionStrings": {
+    "uraniumDb": "server=192.168.0.105;user id=root;database=timezero;pwd=123456;"
+  },
+  "serverSettings": {
+    "maxSimultaneousConnections": 100,
+    "gameServer": "192.168.0.105",
+    "chatServer": "192.168.0.105"
+  }
+}
